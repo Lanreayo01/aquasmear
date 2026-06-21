@@ -1,0 +1,73 @@
+.workspace {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px;
+  height: 100%;
+  min-height: 0;
+}
+
+.workspace__panel {
+  min-height: 0;
+  min-width: 0;
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.workspace__panel--roi {
+  background: var(--bg-panel-soft);
+  border: 1px solid var(--border-glass);
+  backdrop-filter: blur(14px);
+  display: flex;
+  flex-direction: column;
+}
+
+.workspace__panel-label {
+  padding: 10px 14px;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.workspace__roi-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+}
+
+.workspace__diff-toolbar {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  z-index: 4;
+  display: flex;
+  gap: 4px;
+}
+
+.workspace__diff-btn {
+  background: rgba(5, 11, 20, 0.7);
+  border: 1px solid var(--border-glass);
+  color: var(--ink-dim);
+  font-size: 10.5px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-transform: capitalize;
+}
+
+.workspace__diff-btn--active {
+  color: var(--cyan-bright);
+  border-color: var(--cyan);
+  background: var(--cyan-dim);
+}
+
+@media (max-width: 1100px) {
+  .workspace {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+  }
+}

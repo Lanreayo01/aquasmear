@@ -1,0 +1,27 @@
+.slider-row {
+  margin-bottom: 14px;
+}
+
+.slider-row--disabled {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.slider-row__label-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+  font-size: 12.5px;
+}
+
+.slider-row__label-line label {
+  color: var(--ink-dim);
+  letter-spacing: 0.02em;
+}
+
+.slider-row__value {
+  font-family: var(--font-mono);
+  color: var(--cyan-bright);
+  font-size: 12px;
+}

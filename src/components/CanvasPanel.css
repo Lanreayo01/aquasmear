@@ -1,0 +1,68 @@
+.canvas-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.canvas-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  color: var(--ink-dim);
+  border-bottom: 1px solid var(--border-glass);
+  text-transform: uppercase;
+}
+
+.canvas-panel__header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.canvas-panel__badge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--cyan-bright);
+  background: var(--cyan-dim);
+  padding: 2px 6px;
+  border-radius: 6px;
+  text-transform: none;
+}
+
+.canvas-panel__zoom-btn {
+  background: transparent;
+  border: 1px solid var(--border-glass);
+  color: var(--ink-dim);
+  border-radius: 6px;
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.canvas-panel__viewport {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: grab;
+  background: repeating-conic-gradient(#0d1822 0% 25%, #0a141c 0% 50%) 50% / 18px 18px;
+}
+
+.canvas-panel__viewport canvas {
+  max-width: 100%;
+  max-height: 100%;
+  image-rendering: pixelated;
+  transition: transform 0.05s linear;
+}
+
+.canvas-panel__empty {
+  color: var(--ink-dim);
+  font-size: 12.5px;
+}
